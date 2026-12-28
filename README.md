@@ -48,6 +48,21 @@ I primarily work with the following technologies and tools.
 
 ## Selected Projects
 
+### TuniLib
+
+**Multi-tenant SaaS management platform for bookstores and stationery shops**
+
+A SaaS application designed to help bookstores and stationery shops manage products, inventory, purchases, sales and daily business operations.
+
+- Designed a multi-tenant architecture with data isolation between shops.
+- Implemented role-based access control for owners, administrators and cashiers.
+- Developed product, category, inventory and supplier management features.
+- Built a point-of-sale (POS) system supporting partial payments and cash transactions.
+- Implemented purchase and expense management workflows.
+- Designed database functions and business logic using PostgreSQL and Supabase.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` `Zod` `Vercel`
+
 ### TuniJobs
 
 **AI-assisted recruitment platform**
